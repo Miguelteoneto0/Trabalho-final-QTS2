@@ -1,4 +1,4 @@
-// Aluno 3: NOME COMPLETO DO ALUNO 3
+// Aluno 3: Arthur Oliveira Gonçalves
 // Módulo de Magia
 
 function conjurarFeitico(mana, custo, danoMagico, alvos) {

@@ -1,4 +1,4 @@
-// Aluno 2: NOME COMPLETO DO ALUNO 2
+// Aluno 2: Gabriel Luis Ferreira e Silva
 // Módulo de Inventário
 
 function criarMochila() {

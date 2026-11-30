@@ -1,4 +1,4 @@
-// Aluno 5: NOME COMPLETO DO ALUNO 5
+// Aluno 5: Lavinya dos Reis Avelino
 // Módulo de Validação e XP
 
 function validarNome(nome) {

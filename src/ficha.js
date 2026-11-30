@@ -1,4 +1,4 @@
-// Aluno 4: NOME COMPLETO DO ALUNO 4
+// Aluno 4: Tadeu Felipe Parreira Vasconcelos
 // Módulo de Ficha de Personagem
 
 function criarFicha(nome, classe, nivel) {
